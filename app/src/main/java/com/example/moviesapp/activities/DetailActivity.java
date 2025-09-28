@@ -23,7 +23,7 @@ public class DetailActivity extends AppCompatActivity {
     private ImageView ivPoster;
     private OmdbApi api;
 
-    private final String API_KEY = "SUA_API_KEY";
+    private final String API_KEY = "10c23546";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -40,7 +40,7 @@ public class DetailActivity extends AppCompatActivity {
         String imdbID = getIntent().getStringExtra("imdbID");
 
         Retrofit retrofit = new Retrofit.Builder()
-                .baseUrl("https://www.omdbapi.com")
+                .baseUrl("https://www.omdbapi.com/")
                 .addConverterFactory(GsonConverterFactory.create())
                 .build();
 
